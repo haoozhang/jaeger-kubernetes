@@ -1,3 +1,4 @@
 {
-  "azure/observability/opentelemetry-jaeger-to-opentelemetry-app-insights.md": "expected"
+  "detect-opentelemetry-java-jaeger": "expected",
+  "detect-properties-secrets-to-azure-key-vault": "expected"
 }
